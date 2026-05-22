@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Password Generator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Smart Password Generator</h1>
+
+        <!-- User Form -->
+        <div class="form-box">
+
+            <label>Enter Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Enter PAN Number</label>
+            <input type="text" id="pan" placeholder="ABCDE1234F">
+
+            <label>Enter Date of Birth</label>
+            <input type="date" id="dob">
+
+            <button onclick="generatePassword()">
+                Generate Password
+            </button>
+
+        </div>
+
+        <!-- Output Section -->
+        <div class="output-box">
+
+            <h2>Generated Password</h2>
+
+            <div id="passwordDisplay">
+                ------
+            </div>
+
+            <h3>Password Strength</h3>
+
+            <div id="strengthDisplay">
+                ------
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
